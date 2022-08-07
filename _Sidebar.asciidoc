@@ -2,16 +2,14 @@
 
 test table of contents
 
-PL:
-
+.PL:
 * ch1
 - ch1a
 - ch1b
 * ch2
 * ch3
 
-EN:
-
+.EN:
 * chapter 1
 * chapter 2
 * chapter 3
