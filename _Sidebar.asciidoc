@@ -1,13 +1,12 @@
 :toc:
 
-test table of contents
 
 .PL:
 * ch1
 - ch1a
 - ch1b
 * ch2
-* ch3
+* ch3.
 
 .EN:
 * chapter 1
